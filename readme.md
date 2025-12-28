@@ -20,7 +20,7 @@
 
 ---
 
-## 🔧 Setup Inicial - ¿Dónde Carajos Hago Todo? {#setup-inicial}
+## 🔧 Setup Inicial - ¿Dónde Carajos Hago Todo? #setup-inicial
 
 **ESTA ES LA PARTE MÁS IMPORTANTE SI NUNCA HAS PROGRAMADO**
 
